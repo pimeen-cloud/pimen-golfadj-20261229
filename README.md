@@ -2,4 +2,4 @@
 [![rank](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2/pimeen-cloud/pimen-golfadj-20261229/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2)
 [![reward](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2/pimeen-cloud/pimen-golfadj-20261229/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2)
 
-Swaps every adjacent pair of characters on each line of the input text.
+Swaps each adjacent pair of characters within every line of input text.
